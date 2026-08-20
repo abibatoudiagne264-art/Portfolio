@@ -1,0 +1,1 @@
+const EMAIL_CONTACT = "VOTRE_EMAIL_NIS";
